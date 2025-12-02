@@ -1,7 +1,13 @@
-opencv-python
-torch
-transformers
-onnx
-onnxruntime
-pillow
-einops
+# Core dependencies
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+pillow>=10.0.0
+
+# ML/VLM dependencies (optional - for real model inference)
+torch>=2.0.0
+transformers>=4.35.0
+einops>=0.7.0
+
+# ONNX optimization (optional - for model export)
+onnx>=1.14.0
+onnxruntime>=1.16.0
